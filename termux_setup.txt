@@ -14,7 +14,9 @@ pkg install util-linux e2fsprogs dosfstools exfatprogs blk-utils
 --------------------------------------------------------
 PACKAGES:
 --------------------------------------------------------
-pkg install openssh git curl wget htop python android-tools neofetch toilet figlet nmap proot-distro cronie imagemagick libtool tmux man which ffmpeg libusb clang root-repo usbutils sudo busybox 
+pkg install openssh git curl wget htop python android-tools neofetch toilet figlet nmap proot-distro \
+cronie imagemagick libtool tmux man which ffmpeg libusb clang root-repo \
+usbutils sudo busybox exiftool gnupg iproute2
 
 ================================================
 ROOT FIXES:
